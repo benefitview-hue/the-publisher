@@ -1,0 +1,30 @@
+@font-face { font-family: Inter; src: url(inter-latin-wght-normal.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
+:root { --navy: #10213F; --gold: #C9A227; --soft: #F5F6F8; --line: #d9dde5; }
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; color: var(--navy); background: #fff; font: 400 clamp(1.0625rem, 1rem + .2vw, 1.125rem)/1.6 Inter, system-ui, -apple-system, "Segoe UI", sans-serif; }
+h1, h2, h3 { line-height: 1.2; letter-spacing: -.015em; font-weight: 750; text-wrap: balance; }
+h1 { font-size: clamp(2.1rem, 1.5rem + 2.8vw, 3.5rem); line-height: 1.1; margin: 0 0 .5em; }
+h2 { font-size: clamp(1.45rem, 1.3rem + .8vw, 1.875rem); margin: 1.6em 0 .5em; }
+a { color: inherit; text-decoration-color: var(--gold); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--navy); outline-offset: 3px; }
+.hero :focus-visible, footer :focus-visible { outline-color: #fff; }
+.wrap { max-width: 900px; margin-inline: auto; padding-inline: 20px; }
+.preview { margin: 0; padding: 8px 20px; background: var(--gold); font-weight: 700; text-align: center; }
+.hero { background: var(--navy); color: #fff; padding-block: 24px clamp(48px, 9vw, 96px); }
+.hero img { display: block; margin-bottom: clamp(36px, 8vw, 80px); }
+.subhead { max-width: 36em; margin: 0 0 28px; font-size: clamp(1.15rem, 1.05rem + .5vw, 1.375rem); }
+.button { display: inline-flex; align-items: center; justify-content: center; min-height: 56px; padding: 12px 30px; border-radius: 8px; background: var(--gold); color: var(--navy); font-size: 1.1875rem; font-weight: 700; text-decoration: none; }
+.button:hover { background: #d8b440; }
+.note { max-width: 42em; margin: 16px 0 0; font-size: 1rem; }
+.body { max-width: 700px; margin-inline: auto; padding: clamp(32px, 6vw, 64px) 20px; }
+.body > :first-child { margin-top: 0; }
+.body li { margin-block: 12px; }
+.sources { font-size: 1rem; border-top: 1px solid var(--line); margin-top: 40px; padding-top: 16px; }
+.close { background: var(--soft); padding-block: clamp(36px, 6vw, 64px); }
+.close h2 { margin-top: 0; }
+footer { background: var(--navy); color: #fff; font-size: 1rem; padding-block: 24px; }
+.stats { max-width: 1160px; margin-inline: auto; padding: 32px 20px; overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid var(--line); padding: 10px 12px; text-align: start; }
+@media (max-width: 480px) { .button { width: 100%; } }
