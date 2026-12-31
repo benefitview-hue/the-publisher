@@ -1,0 +1,13 @@
+{
+  "name": "the-publisher",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "build": "node build.js",
+    "preview": "PREVIEW=1 wrangler dev"
+  },
+  "dependencies": { "marked": "^18.0.0" },
+  "devDependencies": { "wrangler": "^4.0.0" },
+  "engines": { "node": ">=20" }
+}
